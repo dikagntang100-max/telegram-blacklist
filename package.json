@@ -1,0 +1,16 @@
+
+{
+  "name": "telegram-blacklist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram GramJS group moderation userbot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "telegram": "^2.26.22",
+    "dotenv": "^16.4.7",
+    "input": "^1.0.1"
+  }
+}
